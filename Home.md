@@ -34,7 +34,7 @@ You can now execute these plugin api by using this method:
 ```php
 use pocketmine\event\Listener;
 use pocketmine\event\player\PlayerChatEvent;
-use xqwtxon\ProfanityFilter\PluginAPI;
+use ProfanityFilter\PluginAPI;
 
 class Example implements Listener {
      public function onChat(PlayerChatEvent $ev): void {
