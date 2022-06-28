@@ -76,7 +76,7 @@ wank
 whore
 wtf
 ```
-You call it simply using:
+You call it simply call it by:
 ```php
 PluginAPI::defaultProfanity();
 ```
