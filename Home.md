@@ -1,10 +1,10 @@
-# Introduction
+### Introduction
 Welcome to Plugin Wiki, Here's the basic of sequence in structure of Plugin API. It's introduce the speech of the chat block them.
 
-# Why you should use this one?
+### Why you should use this one?
 It is easy to find out more with profanities. Make sure you have listed of profanities want you to block.
 
-# Simple Configuring
+### Simple Configuring
 Make sure you have list of profanities that will be use.
 ```php
 $words = ["your-word","another-word"];
