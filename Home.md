@@ -13,3 +13,4 @@ It is easy to find out more with profanities. Make sure you have listed of profa
 ### Plugin
 - [Profanity Types](https://github.com/xqwtxon/ProfanityFilter/wiki/Profanity-Types)
 - [Default Banned Words](https://github.com/xqwtxon/ProfanityFilter/wiki/Default-Banned-Words)
+- [Custom Languages](https://github.com/xqwtxon/ProfanityFilter/wiki/Custom-Languages)
