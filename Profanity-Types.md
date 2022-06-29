@@ -1,4 +1,4 @@
-# Profanity Types
+### Profanity Types
 There's 3 options you can customize:
 
 ```yml
