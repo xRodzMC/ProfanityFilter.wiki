@@ -7,7 +7,7 @@ It is easy to find out more with profanities. Make sure you have listed of profa
 <hr>
 
 ### Developers
-- [Introduction](https://github.com/xqwtxon/ProfanityFilter/wiki#introduction)
+- [Simple Configuring](https://github.com/xqwtxon/ProfanityFilter/wiki/Simple-Configuring)
 - [Removing Profanity](https://github.com/xqwtxon/ProfanityFilter/wiki/Removing-Profanity)
 - [Default Profanity Words](https://github.com/xqwtxon/ProfanityFilter/wiki/Default-Profanity-Words)
 ### Plugin
