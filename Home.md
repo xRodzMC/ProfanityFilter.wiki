@@ -10,5 +10,6 @@ It is easy to find out more with profanities. Make sure you have listed of profa
 - [Simple Configuring](https://github.com/xqwtxon/ProfanityFilter/wiki/Simple-Configuring)
 - [Removing Profanity](https://github.com/xqwtxon/ProfanityFilter/wiki/Removing-Profanity)
 - [Default Profanity Words](https://github.com/xqwtxon/ProfanityFilter/wiki/Default-Profanity-Words)
+- [Default Banned Words](https://github.com/xqwtxon/ProfanityFilter/wiki/Default-Banned-Words)
 ### Plugin
 - [Profanity Types](https://github.com/xqwtxon/ProfanityFilter/wiki/Profanity-Types)
