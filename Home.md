@@ -21,7 +21,7 @@ profanity-words:
 ```
 Make sure its in `array` otherwise cause of error's.
 
-# Simple Detecting
+### Simple Detecting
 This how's formatted to use the function.
 ```php
 PluginAPI::detectProfanity(string $message, array $words)
