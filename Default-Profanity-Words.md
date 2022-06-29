@@ -1,4 +1,4 @@
-# Default Profanity Words
+### Default Profanity Words
 These are currently english profanity words as default we using:
 ```
 anal
